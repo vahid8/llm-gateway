@@ -34,3 +34,8 @@ asyncio_mode = "auto"
 [tool.ruff]
 line-length = 100
 target-version = "py310"
+
+[tool.ruff.lint]
+# Pin the rule set to ruff's classic defaults, so a ruff upgrade from Dependabot
+# cannot fail CI by switching on new rules. Add rules here on purpose.
+select = ["E4", "E7", "E9", "F"]
