@@ -2,7 +2,7 @@
 name = "llm-gateway"
 version = "0.1.0"
 description = "OpenAI-compatible LLM gateway across OpenAI, Anthropic & Gemini with cost + latency tracking"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "aiosqlite>=0.20",
     "fastapi>=0.162.2",
@@ -33,7 +33,7 @@ asyncio_mode = "auto"
 
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 # Pin the rule set to ruff's classic defaults, so a ruff upgrade from Dependabot
